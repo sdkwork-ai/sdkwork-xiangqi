@@ -180,10 +180,10 @@ importers:
         specifier: ^29.1.1
         version: 29.1.1
       react:
-        specifier: 'catalog:'
+        specifier: ^19.3.1
         version: 19.3.1
       react-dom:
-        specifier: 'catalog:'
+        specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       typescript:
         specifier: 'catalog:'
@@ -838,13 +838,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-commons:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-commons
@@ -862,11 +862,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -878,16 +878,16 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
-        version: 0.4.6(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -902,11 +902,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -955,16 +955,16 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
-        version: 0.4.6(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -976,11 +976,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -992,13 +992,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -1013,11 +1013,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1054,13 +1054,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-commons:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-commons
@@ -1078,11 +1078,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1116,13 +1116,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-commons:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-commons
@@ -1140,11 +1140,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1156,13 +1156,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -1177,11 +1177,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1193,13 +1193,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -1214,11 +1214,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1264,13 +1264,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -1285,11 +1285,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1301,13 +1301,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-commons:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-commons
@@ -1325,11 +1325,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -1341,13 +1341,13 @@ importers:
     dependencies:
       lucide-react:
         specifier: ^0.546.0
-        version: 0.546.0(react@19.2.7)
+        version: 0.546.0(react@19.3.1)
       motion:
         specifier: ^12.23.24
-        version: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^16.5.6
-        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3)
+        version: 16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3)
       sdkwork-xiangqi-pc-core:
         specifier: workspace:*
         version: link:../sdkwork-xiangqi-pc-core
@@ -1362,11 +1362,11 @@ importers:
         specifier: ^19.0.4
         version: 19.2.3(@types/react@19.2.17)
       react:
-        specifier: ^19.0.0
-        version: 19.2.7
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
-        specifier: ^19.0.0
-        version: 19.2.7(react@19.2.7)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       typescript:
         specifier: ~5.8.2
         version: 5.8.3
@@ -5280,11 +5280,6 @@ packages:
     peerDependencies:
       react: ^19.2.4
 
-  react-dom@19.2.7:
-    resolution: {integrity: sha512-t0BRVXvbiE/o20Hfw669rLbMCDWtYZLvmJigy2f0MxsXF+71pxhR3xOkspmsO8h3ZlNzyibAmtCa3l4lYKk6gQ==}
-    peerDependencies:
-      react: ^19.2.7
-
   react-dom@19.3.1:
     resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
@@ -5398,10 +5393,6 @@ packages:
 
   react@19.2.4:
     resolution: {integrity: sha512-9nfp2hYpCwOjAN+8TZFGhtWEwgvWHXqESH8qT89AT/lWklpLON22Lc8pEtnpsZz7VmawabSU0gCjnj8aC0euHQ==}
-    engines: {node: '>=0.10.0'}
-
-  react@19.2.7:
-    resolution: {integrity: sha512-HNe9WslTbXmFK8o8cmwgAeJFSBvt1bPdHCVKtaaV+WlAN36mpT4hcRpwbf3fY56ar2oIXzsBpOAiIRHAdY0OlQ==}
     engines: {node: '>=0.10.0'}
 
   react@19.3.1:
@@ -9125,15 +9116,6 @@ snapshots:
 
   fraction.js@5.3.4: {}
 
-  framer-motion@12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
-    dependencies:
-      motion-dom: 12.40.0
-      motion-utils: 12.39.0
-      tslib: 2.8.1
-    optionalDependencies:
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
-
   framer-motion@12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       motion-dom: 12.40.0
@@ -9538,10 +9520,6 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@0.546.0(react@19.2.7):
-    dependencies:
-      react: 19.2.7
-
   lucide-react@0.546.0(react@19.3.1):
     dependencies:
       react: 19.3.1
@@ -9655,14 +9633,6 @@ snapshots:
 
   motion-utils@12.39.0: {}
 
-  motion@12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
-    dependencies:
-      framer-motion: 12.40.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
-      tslib: 2.8.1
-    optionalDependencies:
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
-
   motion@12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       framer-motion: 12.40.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9689,11 +9659,6 @@ snapshots:
   natural-compare@1.4.0: {}
 
   negotiator@0.6.3: {}
-
-  next-themes@0.4.6(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
-    dependencies:
-      react: 19.2.7
-      react-dom: 19.2.7(react@19.2.7)
 
   next-themes@0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -9925,11 +9890,6 @@ snapshots:
       react: 19.2.4
       scheduler: 0.27.0
 
-  react-dom@19.2.7(react@19.2.7):
-    dependencies:
-      react: 19.2.7
-      scheduler: 0.27.0
-
   react-dom@19.3.1(react@19.3.1):
     dependencies:
       react: 19.3.1
@@ -9950,17 +9910,6 @@ snapshots:
       use-sync-external-store: 1.6.0(react@19.3.1)
     optionalDependencies:
       react-dom: 19.3.1(react@19.3.1)
-      typescript: 5.8.3
-
-  react-i18next@16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(typescript@5.8.3):
-    dependencies:
-      '@babel/runtime': 7.29.7
-      html-parse-stringify: 3.0.1
-      i18next: 26.7.2(typescript@5.8.3)
-      react: 19.2.7
-      use-sync-external-store: 1.6.0(react@19.2.7)
-    optionalDependencies:
-      react-dom: 19.2.7(react@19.2.7)
       typescript: 5.8.3
 
   react-i18next@16.6.6(i18next@26.7.2(typescript@5.8.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.8.3):
@@ -10038,8 +9987,6 @@ snapshots:
       '@types/react': 19.2.14
 
   react@19.2.4: {}
-
-  react@19.2.7: {}
 
   react@19.3.1: {}
 
@@ -10516,10 +10463,6 @@ snapshots:
   use-sync-external-store@1.6.0(react@19.2.4):
     dependencies:
       react: 19.2.4
-
-  use-sync-external-store@1.6.0(react@19.2.7):
-    dependencies:
-      react: 19.2.7
 
   use-sync-external-store@1.6.0(react@19.3.1):
     dependencies:
