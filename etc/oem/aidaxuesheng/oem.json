@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-xiangqi-pc": {
-      "deployApplicationId": "390909143059271680",
-      "deployApplicationUuid": "eceeba00-bab1-4f96-8eff-97370a0d2cc7"
+      "deployApplicationId": "396344376281796608",
+      "deployApplicationUuid": "20dcb518-1118-46cb-836b-03b6ec0745e1"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390909143042494464",
-    "deployApplicationUuid": "2954e3ab-8a2e-4c6d-a8e2-b073ca224835"
+    "deployApplicationId": "396344376244047872",
+    "deployApplicationUuid": "1c1cc6d0-dc72-4bef-b4b2-2512c753567f"
   }
 }
