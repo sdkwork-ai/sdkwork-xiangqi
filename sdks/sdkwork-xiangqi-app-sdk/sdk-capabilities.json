@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:fb960c867c2601d98681236c35ec56975273dcb60c528bf71159fb89c0c977f7",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-xiangqi-app-sdk",
+  "sdkName": "sdkwork-xiangqi-app-sdk",
+  "title": "SDKWork Xiangqi App API SDK",
+  "sdkOwner": "sdkwork-xiangqi",
+  "apiAuthority": "sdkwork-xiangqi-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkXiangqiAppClient",
+  "packageName": "@sdkwork/xiangqi-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/xiangqi-app-sdk",
+      "transportPackageName": "sdkwork-xiangqi-app-sdk-generated-typescript",
+      "workspace": "sdkwork-xiangqi-app-sdk-typescript",
+      "generatedOutput": "sdkwork-xiangqi-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-xiangqi-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/xiangqi-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "xiangqi.match",
+      "tag": "xiangqi",
+      "operations": [
+        {
+          "operationId": "match.list",
+          "callPath": "xiangqi.match.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/xiangqi/matches",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "match.retrieve",
+          "callPath": "xiangqi.match.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/xiangqi/matches/{matchId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/xiangqi-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-xiangqi-app-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
